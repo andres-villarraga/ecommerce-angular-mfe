@@ -8,11 +8,7 @@
     "currency": "USD",
     "rating": 2.6,
     "reviews": 396,
-    "tags": [
-      "beauty",
-      "mascara",
-      "essence"
-    ],
+    "tags": ["beauty", "mascara", "essence"],
     "stock": 99,
     "images": [
       "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
@@ -44,11 +40,7 @@
     "currency": "USD",
     "rating": 2.9,
     "reviews": 2392,
-    "tags": [
-      "beauty",
-      "eyeshadow",
-      "glamour-beauty"
-    ],
+    "tags": ["beauty", "eyeshadow", "glamour-beauty"],
     "stock": 34,
     "images": [
       "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
@@ -80,11 +72,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 1074,
-    "tags": [
-      "beauty",
-      "face powder",
-      "velvet-touch"
-    ],
+    "tags": ["beauty", "face powder", "velvet-touch"],
     "stock": 89,
     "images": [
       "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
@@ -116,11 +104,7 @@
     "currency": "USD",
     "rating": 4.4,
     "reviews": 93,
-    "tags": [
-      "beauty",
-      "lipstick",
-      "chic-cosmetics"
-    ],
+    "tags": ["beauty", "lipstick", "chic-cosmetics"],
     "stock": 91,
     "images": [
       "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
@@ -152,11 +136,7 @@
     "currency": "USD",
     "rating": 4.3,
     "reviews": 475,
-    "tags": [
-      "beauty",
-      "nail polish",
-      "nail-couture"
-    ],
+    "tags": ["beauty", "nail polish", "nail-couture"],
     "stock": 79,
     "images": [
       "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp",
@@ -188,11 +168,7 @@
     "currency": "USD",
     "rating": 4.4,
     "reviews": 1320,
-    "tags": [
-      "fragrances",
-      "perfumes",
-      "calvin-klein"
-    ],
+    "tags": ["fragrances", "perfumes", "calvin-klein"],
     "stock": 29,
     "images": [
       "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
@@ -224,11 +200,7 @@
     "currency": "USD",
     "rating": 4.3,
     "reviews": 2399,
-    "tags": [
-      "fragrances",
-      "perfumes",
-      "chanel"
-    ],
+    "tags": ["fragrances", "perfumes", "chanel"],
     "stock": 58,
     "images": [
       "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
@@ -260,11 +232,7 @@
     "currency": "USD",
     "rating": 3.8,
     "reviews": 2086,
-    "tags": [
-      "fragrances",
-      "perfumes",
-      "dior"
-    ],
+    "tags": ["fragrances", "perfumes", "dior"],
     "stock": 98,
     "images": [
       "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
@@ -296,11 +264,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 1380,
-    "tags": [
-      "fragrances",
-      "perfumes",
-      "dolce-gabbana"
-    ],
+    "tags": ["fragrances", "perfumes", "dolce-gabbana"],
     "stock": 4,
     "images": [
       "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
@@ -332,11 +296,7 @@
     "currency": "USD",
     "rating": 2.7,
     "reviews": 668,
-    "tags": [
-      "fragrances",
-      "perfumes",
-      "gucci"
-    ],
+    "tags": ["fragrances", "perfumes", "gucci"],
     "stock": 91,
     "images": [
       "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
@@ -368,11 +328,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 397,
-    "tags": [
-      "furniture",
-      "beds",
-      "annibale-colombo"
-    ],
+    "tags": ["furniture", "beds", "annibale-colombo"],
     "stock": 88,
     "images": [
       "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
@@ -404,11 +360,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 1897,
-    "tags": [
-      "furniture",
-      "sofas",
-      "annibale-colombo"
-    ],
+    "tags": ["furniture", "sofas", "annibale-colombo"],
     "stock": 60,
     "images": [
       "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
@@ -440,11 +392,7 @@
     "currency": "USD",
     "rating": 2.9,
     "reviews": 302,
-    "tags": [
-      "furniture",
-      "bedside tables",
-      "furniture-co"
-    ],
+    "tags": ["furniture", "bedside tables", "furniture-co"],
     "stock": 64,
     "images": [
       "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
@@ -476,11 +424,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 1253,
-    "tags": [
-      "furniture",
-      "office chairs",
-      "knoll"
-    ],
+    "tags": ["furniture", "office chairs", "knoll"],
     "stock": 26,
     "images": [
       "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
@@ -512,11 +456,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 993,
-    "tags": [
-      "furniture",
-      "bathroom",
-      "bath-trends"
-    ],
+    "tags": ["furniture", "bathroom", "bath-trends"],
     "stock": 7,
     "images": [
       "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
@@ -548,9 +488,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 1072,
-    "tags": [
-      "fruits"
-    ],
+    "tags": ["fruits"],
     "stock": 8,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
@@ -582,9 +520,7 @@
     "currency": "USD",
     "rating": 4.5,
     "reviews": 122,
-    "tags": [
-      "meat"
-    ],
+    "tags": ["meat"],
     "stock": 86,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
@@ -616,10 +552,7 @@
     "currency": "USD",
     "rating": 3.1,
     "reviews": 1977,
-    "tags": [
-      "pet supplies",
-      "cat food"
-    ],
+    "tags": ["pet supplies", "cat food"],
     "stock": 46,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
@@ -651,9 +584,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 2449,
-    "tags": [
-      "meat"
-    ],
+    "tags": ["meat"],
     "stock": 97,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
@@ -685,9 +616,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 1697,
-    "tags": [
-      "cooking essentials"
-    ],
+    "tags": ["cooking essentials"],
     "stock": 10,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
@@ -719,9 +648,7 @@
     "currency": "USD",
     "rating": 4.1,
     "reviews": 2080,
-    "tags": [
-      "vegetables"
-    ],
+    "tags": ["vegetables"],
     "stock": 84,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp",
@@ -753,10 +680,7 @@
     "currency": "USD",
     "rating": 4.5,
     "reviews": 338,
-    "tags": [
-      "pet supplies",
-      "dog food"
-    ],
+    "tags": ["pet supplies", "dog food"],
     "stock": 71,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp",
@@ -788,9 +712,7 @@
     "currency": "USD",
     "rating": 2.5,
     "reviews": 798,
-    "tags": [
-      "dairy"
-    ],
+    "tags": ["dairy"],
     "stock": 9,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp",
@@ -822,9 +744,7 @@
     "currency": "USD",
     "rating": 3.8,
     "reviews": 1172,
-    "tags": [
-      "seafood"
-    ],
+    "tags": ["seafood"],
     "stock": 74,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp",
@@ -856,9 +776,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 2325,
-    "tags": [
-      "vegetables"
-    ],
+    "tags": ["vegetables"],
     "stock": 33,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp",
@@ -890,9 +808,7 @@
     "currency": "USD",
     "rating": 3.7,
     "reviews": 1771,
-    "tags": [
-      "vegetables"
-    ],
+    "tags": ["vegetables"],
     "stock": 3,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp",
@@ -924,9 +840,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 1047,
-    "tags": [
-      "condiments"
-    ],
+    "tags": ["condiments"],
     "stock": 34,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp",
@@ -958,9 +872,7 @@
     "currency": "USD",
     "rating": 3.4,
     "reviews": 603,
-    "tags": [
-      "desserts"
-    ],
+    "tags": ["desserts"],
     "stock": 27,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
@@ -993,9 +905,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 1713,
-    "tags": [
-      "beverages"
-    ],
+    "tags": ["beverages"],
     "stock": 50,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp",
@@ -1027,9 +937,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 561,
-    "tags": [
-      "fruits"
-    ],
+    "tags": ["fruits"],
     "stock": 99,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
@@ -1061,9 +969,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 583,
-    "tags": [
-      "fruits"
-    ],
+    "tags": ["fruits"],
     "stock": 31,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp",
@@ -1095,9 +1001,7 @@
     "currency": "USD",
     "rating": 2.6,
     "reviews": 1342,
-    "tags": [
-      "dairy"
-    ],
+    "tags": ["dairy"],
     "stock": 27,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp",
@@ -1129,9 +1033,7 @@
     "currency": "USD",
     "rating": 5.0,
     "reviews": 1835,
-    "tags": [
-      "fruits"
-    ],
+    "tags": ["fruits"],
     "stock": 99,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp",
@@ -1163,10 +1065,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 1266,
-    "tags": [
-      "beverages",
-      "coffee"
-    ],
+    "tags": ["beverages", "coffee"],
     "stock": 57,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
@@ -1198,9 +1097,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 2333,
-    "tags": [
-      "vegetables"
-    ],
+    "tags": ["vegetables"],
     "stock": 13,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
@@ -1232,9 +1129,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 1115,
-    "tags": [
-      "health supplements"
-    ],
+    "tags": ["health supplements"],
     "stock": 80,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp",
@@ -1266,9 +1161,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 2472,
-    "tags": [
-      "vegetables"
-    ],
+    "tags": ["vegetables"],
     "stock": 82,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp",
@@ -1300,9 +1193,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 190,
-    "tags": [
-      "grains"
-    ],
+    "tags": ["grains"],
     "stock": 59,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
@@ -1334,9 +1225,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 1470,
-    "tags": [
-      "beverages"
-    ],
+    "tags": ["beverages"],
     "stock": 53,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp",
@@ -1368,9 +1257,7 @@
     "currency": "USD",
     "rating": 3.1,
     "reviews": 129,
-    "tags": [
-      "fruits"
-    ],
+    "tags": ["fruits"],
     "stock": 46,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp",
@@ -1402,9 +1289,7 @@
     "currency": "USD",
     "rating": 2.7,
     "reviews": 2373,
-    "tags": [
-      "household essentials"
-    ],
+    "tags": ["household essentials"],
     "stock": 86,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
@@ -1436,9 +1321,7 @@
     "currency": "USD",
     "rating": 5.0,
     "reviews": 2245,
-    "tags": [
-      "beverages"
-    ],
+    "tags": ["beverages"],
     "stock": 53,
     "images": [
       "https://cdn.dummyjson.com/product-images/groceries/water/1.webp",
@@ -1470,10 +1353,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 2117,
-    "tags": [
-      "home decor",
-      "swing"
-    ],
+    "tags": ["home decor", "swing"],
     "stock": 47,
     "images": [
       "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
@@ -1505,10 +1385,7 @@
     "currency": "USD",
     "rating": 4.5,
     "reviews": 2341,
-    "tags": [
-      "home decor",
-      "photo frame"
-    ],
+    "tags": ["home decor", "photo frame"],
     "stock": 77,
     "images": [
       "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
@@ -1540,10 +1417,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 1995,
-    "tags": [
-      "home decor",
-      "artificial plants"
-    ],
+    "tags": ["home decor", "artificial plants"],
     "stock": 28,
     "images": [
       "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
@@ -1575,10 +1449,7 @@
     "currency": "USD",
     "rating": 3.0,
     "reviews": 294,
-    "tags": [
-      "home decor",
-      "plant accessories"
-    ],
+    "tags": ["home decor", "plant accessories"],
     "stock": 59,
     "images": [
       "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
@@ -1611,10 +1482,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 179,
-    "tags": [
-      "home decor",
-      "lighting"
-    ],
+    "tags": ["home decor", "lighting"],
     "stock": 9,
     "images": [
       "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
@@ -1646,10 +1514,7 @@
     "currency": "USD",
     "rating": 3.3,
     "reviews": 645,
-    "tags": [
-      "kitchen tools",
-      "utensils"
-    ],
+    "tags": ["kitchen tools", "utensils"],
     "stock": 37,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
@@ -1681,10 +1546,7 @@
     "currency": "USD",
     "rating": 4.5,
     "reviews": 644,
-    "tags": [
-      "drinkware",
-      "cups"
-    ],
+    "tags": ["drinkware", "cups"],
     "stock": 75,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
@@ -1716,10 +1578,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 931,
-    "tags": [
-      "kitchen tools",
-      "utensils"
-    ],
+    "tags": ["kitchen tools", "utensils"],
     "stock": 73,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
@@ -1751,10 +1610,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 2412,
-    "tags": [
-      "kitchen appliances",
-      "blenders"
-    ],
+    "tags": ["kitchen appliances", "blenders"],
     "stock": 9,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
@@ -1787,10 +1643,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 762,
-    "tags": [
-      "cookware",
-      "woks"
-    ],
+    "tags": ["cookware", "woks"],
     "stock": 40,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
@@ -1822,10 +1675,7 @@
     "currency": "USD",
     "rating": 3.7,
     "reviews": 162,
-    "tags": [
-      "kitchen tools",
-      "cutting boards"
-    ],
+    "tags": ["kitchen tools", "cutting boards"],
     "stock": 14,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
@@ -1857,10 +1707,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 2376,
-    "tags": [
-      "kitchen tools",
-      "juicers"
-    ],
+    "tags": ["kitchen tools", "juicers"],
     "stock": 22,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp",
@@ -1892,10 +1739,7 @@
     "currency": "USD",
     "rating": 3.1,
     "reviews": 374,
-    "tags": [
-      "kitchen tools",
-      "slicers"
-    ],
+    "tags": ["kitchen tools", "slicers"],
     "stock": 40,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp",
@@ -1927,10 +1771,7 @@
     "currency": "USD",
     "rating": 4.1,
     "reviews": 1546,
-    "tags": [
-      "kitchen appliances",
-      "cooktops"
-    ],
+    "tags": ["kitchen appliances", "cooktops"],
     "stock": 21,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
@@ -1963,10 +1804,7 @@
     "currency": "USD",
     "rating": 3.0,
     "reviews": 92,
-    "tags": [
-      "kitchen tools",
-      "strainers"
-    ],
+    "tags": ["kitchen tools", "strainers"],
     "stock": 85,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp",
@@ -1998,10 +1836,7 @@
     "currency": "USD",
     "rating": 3.1,
     "reviews": 1459,
-    "tags": [
-      "kitchen tools",
-      "utensils"
-    ],
+    "tags": ["kitchen tools", "utensils"],
     "stock": 7,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp",
@@ -2033,10 +1868,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 1998,
-    "tags": [
-      "drinkware",
-      "glasses"
-    ],
+    "tags": ["drinkware", "glasses"],
     "stock": 46,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp",
@@ -2068,10 +1900,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 389,
-    "tags": [
-      "kitchen tools",
-      "graters"
-    ],
+    "tags": ["kitchen tools", "graters"],
     "stock": 84,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp",
@@ -2103,10 +1932,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 1476,
-    "tags": [
-      "kitchen appliances",
-      "blenders"
-    ],
+    "tags": ["kitchen appliances", "blenders"],
     "stock": 84,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp",
@@ -2138,10 +1964,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 2092,
-    "tags": [
-      "kitchen tools",
-      "ice cube trays"
-    ],
+    "tags": ["kitchen tools", "ice cube trays"],
     "stock": 13,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
@@ -2173,10 +1996,7 @@
     "currency": "USD",
     "rating": 3.1,
     "reviews": 841,
-    "tags": [
-      "kitchen tools",
-      "strainers"
-    ],
+    "tags": ["kitchen tools", "strainers"],
     "stock": 68,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp",
@@ -2208,10 +2028,7 @@
     "currency": "USD",
     "rating": 3.3,
     "reviews": 338,
-    "tags": [
-      "kitchen tools",
-      "cutlery"
-    ],
+    "tags": ["kitchen tools", "cutlery"],
     "stock": 7,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp",
@@ -2243,10 +2060,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 1799,
-    "tags": [
-      "kitchen tools",
-      "storage"
-    ],
+    "tags": ["kitchen tools", "storage"],
     "stock": 94,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
@@ -2278,10 +2092,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 766,
-    "tags": [
-      "kitchen appliances",
-      "microwaves"
-    ],
+    "tags": ["kitchen appliances", "microwaves"],
     "stock": 59,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
@@ -2314,10 +2125,7 @@
     "currency": "USD",
     "rating": 2.6,
     "reviews": 1150,
-    "tags": [
-      "kitchen tools",
-      "organization"
-    ],
+    "tags": ["kitchen tools", "organization"],
     "stock": 88,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
@@ -2349,10 +2157,7 @@
     "currency": "USD",
     "rating": 2.8,
     "reviews": 1806,
-    "tags": [
-      "cookware",
-      "pans"
-    ],
+    "tags": ["cookware", "pans"],
     "stock": 90,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp",
@@ -2384,10 +2189,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 1766,
-    "tags": [
-      "dinnerware",
-      "plates"
-    ],
+    "tags": ["dinnerware", "plates"],
     "stock": 66,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp",
@@ -2419,10 +2221,7 @@
     "currency": "USD",
     "rating": 4.4,
     "reviews": 1693,
-    "tags": [
-      "kitchen tools",
-      "tongs"
-    ],
+    "tags": ["kitchen tools", "tongs"],
     "stock": 82,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp",
@@ -2454,10 +2253,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 2446,
-    "tags": [
-      "cookware",
-      "pots"
-    ],
+    "tags": ["cookware", "pots"],
     "stock": 40,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
@@ -2489,10 +2285,7 @@
     "currency": "USD",
     "rating": 3.4,
     "reviews": 964,
-    "tags": [
-      "kitchen tools",
-      "turners"
-    ],
+    "tags": ["kitchen tools", "turners"],
     "stock": 88,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp",
@@ -2524,10 +2317,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 1667,
-    "tags": [
-      "kitchen tools",
-      "organization"
-    ],
+    "tags": ["kitchen tools", "organization"],
     "stock": 79,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
@@ -2559,10 +2349,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 1821,
-    "tags": [
-      "kitchen tools",
-      "utensils"
-    ],
+    "tags": ["kitchen tools", "utensils"],
     "stock": 59,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp",
@@ -2594,10 +2381,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 1040,
-    "tags": [
-      "serveware",
-      "trays"
-    ],
+    "tags": ["serveware", "trays"],
     "stock": 71,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp",
@@ -2629,10 +2413,7 @@
     "currency": "USD",
     "rating": 2.9,
     "reviews": 1246,
-    "tags": [
-      "kitchen tools",
-      "baking"
-    ],
+    "tags": ["kitchen tools", "baking"],
     "stock": 80,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp",
@@ -2664,10 +2445,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 607,
-    "tags": [
-      "kitchen tools",
-      "peelers"
-    ],
+    "tags": ["kitchen tools", "peelers"],
     "stock": 35,
     "images": [
       "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp",
@@ -2699,10 +2477,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 784,
-    "tags": [
-      "laptops",
-      "apple"
-    ],
+    "tags": ["laptops", "apple"],
     "stock": 24,
     "images": [
       "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
@@ -2734,10 +2509,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 282,
-    "tags": [
-      "laptops",
-      "asus"
-    ],
+    "tags": ["laptops", "asus"],
     "stock": 45,
     "images": [
       "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
@@ -2769,10 +2541,7 @@
     "currency": "USD",
     "rating": 5.0,
     "reviews": 913,
-    "tags": [
-      "laptops",
-      "huawei"
-    ],
+    "tags": ["laptops", "huawei"],
     "stock": 75,
     "images": [
       "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
@@ -2804,10 +2573,7 @@
     "currency": "USD",
     "rating": 2.9,
     "reviews": 1856,
-    "tags": [
-      "laptops",
-      "lenovo"
-    ],
+    "tags": ["laptops", "lenovo"],
     "stock": 40,
     "images": [
       "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
@@ -2839,10 +2605,7 @@
     "currency": "USD",
     "rating": 2.7,
     "reviews": 1943,
-    "tags": [
-      "laptops",
-      "dell"
-    ],
+    "tags": ["laptops", "dell"],
     "stock": 74,
     "images": [
       "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
@@ -2874,11 +2637,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 2308,
-    "tags": [
-      "clothing",
-      "men's shirts",
-      "fashion-trends"
-    ],
+    "tags": ["clothing", "men's shirts", "fashion-trends"],
     "stock": 38,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
@@ -2915,11 +2674,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 527,
-    "tags": [
-      "clothing",
-      "men's t-shirts",
-      "gigabyte"
-    ],
+    "tags": ["clothing", "men's t-shirts", "gigabyte"],
     "stock": 90,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
@@ -2956,11 +2711,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 1776,
-    "tags": [
-      "clothing",
-      "men's shirts",
-      "classic-wear"
-    ],
+    "tags": ["clothing", "men's shirts", "classic-wear"],
     "stock": 82,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
@@ -2997,11 +2748,7 @@
     "currency": "USD",
     "rating": 2.9,
     "reviews": 2391,
-    "tags": [
-      "clothing",
-      "men's shirts",
-      "casual-comfort"
-    ],
+    "tags": ["clothing", "men's shirts", "casual-comfort"],
     "stock": 2,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
@@ -3038,11 +2785,7 @@
     "currency": "USD",
     "rating": 2.7,
     "reviews": 2046,
-    "tags": [
-      "clothing",
-      "men's shirts",
-      "urban-chic"
-    ],
+    "tags": ["clothing", "men's shirts", "urban-chic"],
     "stock": 95,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
@@ -3071,11 +2814,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 2050,
-    "tags": [
-      "footwear",
-      "athletic shoes",
-      "nike"
-    ],
+    "tags": ["footwear", "athletic shoes", "nike"],
     "stock": 7,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
@@ -3120,11 +2859,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 607,
-    "tags": [
-      "footwear",
-      "sports cleats",
-      "nike"
-    ],
+    "tags": ["footwear", "sports cleats", "nike"],
     "stock": 12,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
@@ -3157,11 +2892,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 445,
-    "tags": [
-      "footwear",
-      "casual shoes",
-      "puma"
-    ],
+    "tags": ["footwear", "casual shoes", "puma"],
     "stock": 90,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
@@ -3202,11 +2933,7 @@
     "currency": "USD",
     "rating": 4.8,
     "reviews": 1849,
-    "tags": [
-      "footwear",
-      "athletic shoes",
-      "off-white"
-    ],
+    "tags": ["footwear", "athletic shoes", "off-white"],
     "stock": 17,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
@@ -3235,11 +2962,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 592,
-    "tags": [
-      "footwear",
-      "casual shoes",
-      "off-white"
-    ],
+    "tags": ["footwear", "casual shoes", "off-white"],
     "stock": 62,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
@@ -3284,11 +3007,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 857,
-    "tags": [
-      "watches",
-      "leather watches",
-      "fashion-timepieces"
-    ],
+    "tags": ["watches", "leather watches", "fashion-timepieces"],
     "stock": 32,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
@@ -3324,11 +3043,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 1795,
-    "tags": [
-      "watches",
-      "luxury watches",
-      "longines"
-    ],
+    "tags": ["watches", "luxury watches", "longines"],
     "stock": 100,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
@@ -3364,11 +3079,7 @@
     "currency": "USD",
     "rating": 5.0,
     "reviews": 1486,
-    "tags": [
-      "watches",
-      "luxury watches",
-      "rolex"
-    ],
+    "tags": ["watches", "luxury watches", "rolex"],
     "stock": 40,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
@@ -3396,11 +3107,7 @@
     "currency": "USD",
     "rating": 2.6,
     "reviews": 551,
-    "tags": [
-      "watches",
-      "luxury watches",
-      "rolex"
-    ],
+    "tags": ["watches", "luxury watches", "rolex"],
     "stock": 36,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
@@ -3436,11 +3143,7 @@
     "currency": "USD",
     "rating": 3.7,
     "reviews": 1805,
-    "tags": [
-      "watches",
-      "luxury watches",
-      "rolex"
-    ],
+    "tags": ["watches", "luxury watches", "rolex"],
     "stock": 86,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
@@ -3472,11 +3175,7 @@
     "currency": "USD",
     "rating": 2.7,
     "reviews": 1381,
-    "tags": [
-      "watches",
-      "luxury watches",
-      "rolex"
-    ],
+    "tags": ["watches", "luxury watches", "rolex"],
     "stock": 55,
     "images": [
       "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
@@ -3512,11 +3211,7 @@
     "currency": "USD",
     "rating": 5.0,
     "reviews": 1601,
-    "tags": [
-      "electronics",
-      "smart speakers",
-      "amazon"
-    ],
+    "tags": ["electronics", "smart speakers", "amazon"],
     "stock": 61,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
@@ -3552,11 +3247,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 1090,
-    "tags": [
-      "electronics",
-      "wireless earphones",
-      "apple"
-    ],
+    "tags": ["electronics", "wireless earphones", "apple"],
     "stock": 67,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
@@ -3592,11 +3283,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 1057,
-    "tags": [
-      "electronics",
-      "over-ear headphones",
-      "apple"
-    ],
+    "tags": ["electronics", "over-ear headphones", "apple"],
     "stock": 59,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
@@ -3628,11 +3315,7 @@
     "currency": "USD",
     "rating": 3.7,
     "reviews": 2101,
-    "tags": [
-      "electronics",
-      "wireless chargers",
-      "apple"
-    ],
+    "tags": ["electronics", "wireless chargers", "apple"],
     "stock": 1,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
@@ -3668,11 +3351,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 534,
-    "tags": [
-      "electronics",
-      "smart speakers",
-      "apple"
-    ],
+    "tags": ["electronics", "smart speakers", "apple"],
     "stock": 27,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
@@ -3708,11 +3387,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 324,
-    "tags": [
-      "electronics",
-      "chargers",
-      "apple"
-    ],
+    "tags": ["electronics", "chargers", "apple"],
     "stock": 31,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
@@ -3748,11 +3423,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 2046,
-    "tags": [
-      "electronics",
-      "power banks",
-      "apple"
-    ],
+    "tags": ["electronics", "power banks", "apple"],
     "stock": 1,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
@@ -3788,11 +3459,7 @@
     "currency": "USD",
     "rating": 2.7,
     "reviews": 1994,
-    "tags": [
-      "electronics",
-      "smartwatches",
-      "apple"
-    ],
+    "tags": ["electronics", "smartwatches", "apple"],
     "stock": 33,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
@@ -3828,11 +3495,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 779,
-    "tags": [
-      "electronics",
-      "wireless earphones",
-      "beats"
-    ],
+    "tags": ["electronics", "wireless earphones", "beats"],
     "stock": 50,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
@@ -3860,11 +3523,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 792,
-    "tags": [
-      "electronics",
-      "phone accessories",
-      "apple"
-    ],
+    "tags": ["electronics", "phone accessories", "apple"],
     "stock": 69,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
@@ -3897,11 +3556,7 @@
     "currency": "USD",
     "rating": 4.4,
     "reviews": 2256,
-    "tags": [
-      "electronics",
-      "camera accessories",
-      "techgear"
-    ],
+    "tags": ["electronics", "camera accessories", "techgear"],
     "stock": 48,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
@@ -3937,11 +3592,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 2429,
-    "tags": [
-      "electronics",
-      "selfie accessories",
-      "gadgetmaster"
-    ],
+    "tags": ["electronics", "selfie accessories", "gadgetmaster"],
     "stock": 58,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
@@ -3977,11 +3628,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 1716,
-    "tags": [
-      "electronics",
-      "selfie accessories",
-      "snaptech"
-    ],
+    "tags": ["electronics", "selfie accessories", "snaptech"],
     "stock": 11,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
@@ -4017,11 +3664,7 @@
     "currency": "USD",
     "rating": 2.8,
     "reviews": 943,
-    "tags": [
-      "electronics",
-      "camera accessories",
-      "provision"
-    ],
+    "tags": ["electronics", "camera accessories", "provision"],
     "stock": 15,
     "images": [
       "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
@@ -4057,10 +3700,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 1247,
-    "tags": [
-      "motorcycles",
-      "generic-motors"
-    ],
+    "tags": ["motorcycles", "generic-motors"],
     "stock": 34,
     "images": [
       "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
@@ -4093,11 +3733,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 2213,
-    "tags": [
-      "motorcycles",
-      "sportbikes",
-      "kawasaki"
-    ],
+    "tags": ["motorcycles", "sportbikes", "kawasaki"],
     "stock": 52,
     "images": [
       "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/1.webp",
@@ -4130,11 +3766,7 @@
     "currency": "USD",
     "rating": 3.0,
     "reviews": 1402,
-    "tags": [
-      "motorcycles",
-      "sportbikes",
-      "motogp"
-    ],
+    "tags": ["motorcycles", "sportbikes", "motogp"],
     "stock": 10,
     "images": [
       "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/1.webp",
@@ -4167,11 +3799,7 @@
     "currency": "USD",
     "rating": 2.5,
     "reviews": 1134,
-    "tags": [
-      "motorcycles",
-      "scooters",
-      "scootmaster"
-    ],
+    "tags": ["motorcycles", "scooters", "scootmaster"],
     "stock": 84,
     "images": [
       "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/1.webp",
@@ -4204,11 +3832,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 2171,
-    "tags": [
-      "motorcycles",
-      "sportbikes",
-      "speedmaster"
-    ],
+    "tags": ["motorcycles", "sportbikes", "speedmaster"],
     "stock": 0,
     "images": [
       "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/1.webp",
@@ -4241,11 +3865,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 119,
-    "tags": [
-      "personal care",
-      "hand soap",
-      "attitude"
-    ],
+    "tags": ["personal care", "hand soap", "attitude"],
     "stock": 94,
     "images": [
       "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
@@ -4277,11 +3897,7 @@
     "currency": "USD",
     "rating": 4.5,
     "reviews": 1048,
-    "tags": [
-      "personal care",
-      "body wash",
-      "olay"
-    ],
+    "tags": ["personal care", "body wash", "olay"],
     "stock": 34,
     "images": [
       "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
@@ -4313,11 +3929,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 1040,
-    "tags": [
-      "personal care",
-      "body lotion",
-      "vaseline"
-    ],
+    "tags": ["personal care", "body lotion", "vaseline"],
     "stock": 95,
     "images": [
       "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
@@ -4349,10 +3961,7 @@
     "currency": "USD",
     "rating": 2.8,
     "reviews": 546,
-    "tags": [
-      "smartphones",
-      "apple"
-    ],
+    "tags": ["smartphones", "apple"],
     "stock": 25,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
@@ -4384,10 +3993,7 @@
     "currency": "USD",
     "rating": 3.4,
     "reviews": 1562,
-    "tags": [
-      "smartphones",
-      "apple"
-    ],
+    "tags": ["smartphones", "apple"],
     "stock": 60,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
@@ -4423,10 +4029,7 @@
     "currency": "USD",
     "rating": 4.1,
     "reviews": 565,
-    "tags": [
-      "smartphones",
-      "apple"
-    ],
+    "tags": ["smartphones", "apple"],
     "stock": 56,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
@@ -4458,10 +4061,7 @@
     "currency": "USD",
     "rating": 2.5,
     "reviews": 85,
-    "tags": [
-      "smartphones",
-      "apple"
-    ],
+    "tags": ["smartphones", "apple"],
     "stock": 37,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
@@ -4497,10 +4097,7 @@
     "currency": "USD",
     "rating": 3.9,
     "reviews": 1935,
-    "tags": [
-      "smartphones",
-      "oppo"
-    ],
+    "tags": ["smartphones", "oppo"],
     "stock": 19,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
@@ -4532,10 +4129,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 2219,
-    "tags": [
-      "smartphones",
-      "oppo"
-    ],
+    "tags": ["smartphones", "oppo"],
     "stock": 78,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
@@ -4571,10 +4165,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 1215,
-    "tags": [
-      "smartphones",
-      "oppo"
-    ],
+    "tags": ["smartphones", "oppo"],
     "stock": 55,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
@@ -4611,10 +4202,7 @@
     "currency": "USD",
     "rating": 4.2,
     "reviews": 133,
-    "tags": [
-      "smartphones",
-      "realme"
-    ],
+    "tags": ["smartphones", "realme"],
     "stock": 48,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
@@ -4646,10 +4234,7 @@
     "currency": "USD",
     "rating": 3.7,
     "reviews": 437,
-    "tags": [
-      "smartphones",
-      "realme"
-    ],
+    "tags": ["smartphones", "realme"],
     "stock": 12,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
@@ -4685,10 +4270,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 1531,
-    "tags": [
-      "smartphones",
-      "realme"
-    ],
+    "tags": ["smartphones", "realme"],
     "stock": 80,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
@@ -4724,11 +4306,7 @@
     "currency": "USD",
     "rating": 3.3,
     "reviews": 833,
-    "tags": [
-      "smartphones",
-      "samsung galaxy",
-      "samsung"
-    ],
+    "tags": ["smartphones", "samsung galaxy", "samsung"],
     "stock": 67,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
@@ -4764,11 +4342,7 @@
     "currency": "USD",
     "rating": 4.4,
     "reviews": 2049,
-    "tags": [
-      "smartphones",
-      "samsung galaxy",
-      "samsung"
-    ],
+    "tags": ["smartphones", "samsung galaxy", "samsung"],
     "stock": 0,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
@@ -4804,11 +4378,7 @@
     "currency": "USD",
     "rating": 3.1,
     "reviews": 381,
-    "tags": [
-      "smartphones",
-      "samsung galaxy",
-      "samsung"
-    ],
+    "tags": ["smartphones", "samsung galaxy", "samsung"],
     "stock": 19,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
@@ -4844,10 +4414,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 287,
-    "tags": [
-      "smartphones",
-      "vivo"
-    ],
+    "tags": ["smartphones", "vivo"],
     "stock": 50,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
@@ -4883,10 +4450,7 @@
     "currency": "USD",
     "rating": 3.6,
     "reviews": 1067,
-    "tags": [
-      "smartphones",
-      "vivo"
-    ],
+    "tags": ["smartphones", "vivo"],
     "stock": 82,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
@@ -4922,10 +4486,7 @@
     "currency": "USD",
     "rating": 4.3,
     "reviews": 1478,
-    "tags": [
-      "smartphones",
-      "vivo"
-    ],
+    "tags": ["smartphones", "vivo"],
     "stock": 7,
     "images": [
       "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
@@ -4961,10 +4522,7 @@
     "currency": "USD",
     "rating": 4.9,
     "reviews": 1670,
-    "tags": [
-      "sports equipment",
-      "american football"
-    ],
+    "tags": ["sports equipment", "american football"],
     "stock": 53,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp",
@@ -4996,10 +4554,7 @@
     "currency": "USD",
     "rating": 2.6,
     "reviews": 770,
-    "tags": [
-      "sports equipment",
-      "baseball"
-    ],
+    "tags": ["sports equipment", "baseball"],
     "stock": 100,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp",
@@ -5031,10 +4586,7 @@
     "currency": "USD",
     "rating": 4.0,
     "reviews": 946,
-    "tags": [
-      "sports equipment",
-      "baseball"
-    ],
+    "tags": ["sports equipment", "baseball"],
     "stock": 22,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
@@ -5066,10 +4618,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 1601,
-    "tags": [
-      "sports equipment",
-      "basketball"
-    ],
+    "tags": ["sports equipment", "basketball"],
     "stock": 75,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
@@ -5101,10 +4650,7 @@
     "currency": "USD",
     "rating": 4.6,
     "reviews": 1696,
-    "tags": [
-      "sports equipment",
-      "basketball"
-    ],
+    "tags": ["sports equipment", "basketball"],
     "stock": 43,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp",
@@ -5136,10 +4682,7 @@
     "currency": "USD",
     "rating": 3.5,
     "reviews": 413,
-    "tags": [
-      "sports equipment",
-      "cricket"
-    ],
+    "tags": ["sports equipment", "cricket"],
     "stock": 30,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp",
@@ -5171,10 +4714,7 @@
     "currency": "USD",
     "rating": 3.2,
     "reviews": 580,
-    "tags": [
-      "sports equipment",
-      "cricket"
-    ],
+    "tags": ["sports equipment", "cricket"],
     "stock": 98,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
@@ -5206,10 +4746,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 2419,
-    "tags": [
-      "sports equipment",
-      "cricket"
-    ],
+    "tags": ["sports equipment", "cricket"],
     "stock": 10,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
@@ -5242,10 +4779,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 1095,
-    "tags": [
-      "sports equipment",
-      "cricket"
-    ],
+    "tags": ["sports equipment", "cricket"],
     "stock": 25,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp",
@@ -5277,10 +4811,7 @@
     "currency": "USD",
     "rating": 2.9,
     "reviews": 889,
-    "tags": [
-      "sports equipment",
-      "badminton"
-    ],
+    "tags": ["sports equipment", "badminton"],
     "stock": 95,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp",
@@ -5312,10 +4843,7 @@
     "currency": "USD",
     "rating": 3.3,
     "reviews": 1896,
-    "tags": [
-      "sports equipment",
-      "football"
-    ],
+    "tags": ["sports equipment", "football"],
     "stock": 96,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
@@ -5347,10 +4875,7 @@
     "currency": "USD",
     "rating": 4.3,
     "reviews": 329,
-    "tags": [
-      "sports equipment",
-      "golf"
-    ],
+    "tags": ["sports equipment", "golf"],
     "stock": 84,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp",
@@ -5382,10 +4907,7 @@
     "currency": "USD",
     "rating": 4.4,
     "reviews": 2379,
-    "tags": [
-      "sports equipment",
-      "golf"
-    ],
+    "tags": ["sports equipment", "golf"],
     "stock": 90,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp",
@@ -5417,10 +4939,7 @@
     "currency": "USD",
     "rating": 4.7,
     "reviews": 387,
-    "tags": [
-      "sports equipment",
-      "baseball"
-    ],
+    "tags": ["sports equipment", "baseball"],
     "stock": 16,
     "images": [
       "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp",

@@ -8,7 +8,7 @@ import { ButtonComponent } from '@shell/shared-ui';
   selector: 'ecom-product',
   styleUrl: './product.component.scss',
   templateUrl: './product.component.html',
-  standalone: true
+  standalone: true,
 })
 export class ProductComponent {
   readonly product = input.required<Product>();

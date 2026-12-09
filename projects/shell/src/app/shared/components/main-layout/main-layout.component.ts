@@ -7,6 +7,6 @@ import { RouterOutlet } from '@angular/router';
   selector: 'app-main-layout',
   styleUrl: './main-layout.component.scss',
   templateUrl: 'main-layout.component.html',
-  standalone: true
+  standalone: true,
 })
 export class MainLayoutComponent {}

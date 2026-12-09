@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, effect, inject} from '@angular/core';
+import { ChangeDetectionStrategy, Component, effect, inject } from '@angular/core';
 import { CheckoutFacade } from '../../state/checkout.facade';
 import { CartFacade } from '@shell/cart-state';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -23,13 +23,13 @@ export class CheckoutPageComponent {
     phone: ['', Validators.required, Validators.pattern(/^\+?[0-9 ]{7,15}$/)],
     address: ['', Validators.required],
     city: ['', Validators.required],
-  })
+  });
 
   constructor() {
     this.facade.reset();
 
     effect(() => {
-      if(this.facade.isSuccess()){
+      if (this.facade.isSuccess()) {
         this.router.navigate(['confirmation'], { relativeTo: this.route });
       }
     });
@@ -41,12 +41,11 @@ export class CheckoutPageComponent {
   }
 
   protected submit() {
-    if(this.form.invalid) {
+    if (this.form.invalid) {
       this.form.markAllAsTouched();
       return;
     }
 
     this.facade.placeOrder(this.form.getRawValue());
   }
-
 }

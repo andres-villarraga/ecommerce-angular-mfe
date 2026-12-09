@@ -1,8 +1,8 @@
-import { computed, inject, Injectable } from "@angular/core";
-import { Store } from "@ngrx/store";
-import { checkoutFeature } from "./checkout.features";
-import { CheckoutPageActions } from "./checkout.actions";
-import { CustomerInfo } from "./checkout.models";
+import { computed, inject, Injectable } from '@angular/core';
+import { Store } from '@ngrx/store';
+import { checkoutFeature } from './checkout.features';
+import { CheckoutPageActions } from './checkout.actions';
+import { CustomerInfo } from './checkout.models';
 
 @Injectable({ providedIn: 'root' })
 export class CheckoutFacade {

@@ -3,8 +3,8 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
 
 :root {
-  --font-heading: "Lora", serif;
-  --font-body: "DM Sans", sans-serif;
+  --font-heading: 'Lora', serif;
+  --font-body: 'DM Sans', sans-serif;
 
   --font-size-h1: 2.25rem;
   --font-size-h2: 1.875rem;
@@ -14,10 +14,9 @@
 
   --line-height-body: 1.5;
   --line-height-heading: 1.25;
-
 }
 
-body{
+body {
   padding: 0;
   margin: 0;
   font-family: var(--font-body);
@@ -28,13 +27,18 @@ body{
   background-color: var(--ecom-color-bg, #f6f1e9);
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-weight: 500;
   font-family: var(--font-heading);
   line-height: var(--line-height-heading);
 }
 
-button, input, select, textarea {
+button,
+input,
+select,
+textarea {
   font-family: var(--font-body);
 }
 

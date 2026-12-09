@@ -22,11 +22,23 @@ export const checkoutFeature = createFeature({
     initialState,
 
     //
-    on(CheckoutPageActions.placeOrder, (): CheckoutState => ({ status: 'submitting', order: null, error: null })),
+    on(CheckoutPageActions.placeOrder, (): CheckoutState => ({
+      status: 'submitting',
+      order: null,
+      error: null,
+    })),
     on(CheckoutPageActions.reset, (): CheckoutState => initialState),
 
     //
-    on(CheckoutApiAction.orderPlaced, (_, { order }): CheckoutState => ({ status: 'success', order, error: null })),
-    on(CheckoutApiAction.orderFailed, (state, { error }): CheckoutState => ({ ...state, status: 'error', error })),
-  )
+    on(CheckoutApiAction.orderPlaced, (_, { order }): CheckoutState => ({
+      status: 'success',
+      order,
+      error: null,
+    })),
+    on(CheckoutApiAction.orderFailed, (state, { error }): CheckoutState => ({
+      ...state,
+      status: 'error',
+      error,
+    })),
+  ),
 });

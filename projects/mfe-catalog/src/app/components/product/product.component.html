@@ -2,17 +2,21 @@
 
 <div class="products-container">
   <section class="image-container">
-    <img [ngSrc]="data.images[2]" alt="image-product" width="197" height="197" [priority]="priority()">
+    <img
+      [ngSrc]="data.images[2]"
+      alt="image-product"
+      width="197"
+      height="197"
+      [priority]="priority()"
+    />
   </section>
   <section class="information-container">
-    <h3 class="information-container__product-title">{{ data.name  }}</h3>
+    <h3 class="information-container__product-title">{{ data.name }}</h3>
     <p class="information-container__product-category">{{ data.category }}</p>
     <!-- <ecom-rate></ecom-rate> -->
     <h3>{{ data.price | currency }}</h3>
   </section>
   <section class="button-section">
-    <button ecomButton>
-      Add to Card
-    </button>
+    <button ecomButton>Add to Card</button>
   </section>
 </div>

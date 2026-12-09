@@ -1,6 +1,6 @@
 .products-container {
   margin: 10px 20px;
-  border: .5px solid var(--ecom-color-surface);
+  border: 0.5px solid var(--ecom-color-surface);
   border-radius: 5%;
   height: auto;
 
@@ -13,7 +13,7 @@
     padding: 0 10px;
 
     &__product-title {
-      font-size: clamp(15px, .9cqi, 19px);
+      font-size: clamp(15px, 0.9cqi, 19px);
     }
 
     &__product-category {

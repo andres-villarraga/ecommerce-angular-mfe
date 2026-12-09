@@ -1,14 +1,11 @@
-
 <ecom-banner></ecom-banner>
-<aside>
-  // Filters
-</aside>
+<aside>// Filters</aside>
 <main>
   <article class="product-list-container">
-    @if(isLoading()) {
+    @if (isLoading()) {
       <h1>There are no products</h1>
     }
-    @for(product of productList(); track product.id; let i = $index) {
+    @for (product of productList(); track product.id; let i = $index) {
       <ecom-product [product]="product" [priority]="i < 20"></ecom-product>
     }
   </article>
