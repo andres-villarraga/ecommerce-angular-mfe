@@ -13,14 +13,14 @@ export const routes: Routes = [
         path: '',
         component: CheckoutPageComponent,
         canActivate: [cartNotEmptyGuard],
-        title: 'Checkout'
+        title: 'Checkout',
       },
       {
         path: 'confirmation',
         component: ConfirmationPageComponent,
         canActivate: [orderPlacedGuard],
-        title: 'Order Confirmed'
+        title: 'Order Confirmed',
       },
-    ]
-  }
+    ],
+  },
 ];

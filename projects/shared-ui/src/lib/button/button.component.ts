@@ -15,7 +15,7 @@ export type ButtonSize = 'sm' | 'md' | 'lg';
     '[attr.data-size]': 'size()',
     '[attr.aria-busy]': 'loading() ? "true" : null',
     '[disabled]': 'disabled() || loading()',
-  }
+  },
 })
 export class ButtonComponent {
   readonly variant = input<ButtonVariant>('primary');

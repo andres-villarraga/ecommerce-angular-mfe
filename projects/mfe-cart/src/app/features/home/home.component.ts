@@ -1,6 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { ButtonComponent } from "@shell/shared-ui";
-
+import { ButtonComponent } from '@shell/shared-ui';
 
 @Component({
   imports: [ButtonComponent],
@@ -9,5 +8,4 @@ import { ButtonComponent } from "@shell/shared-ui";
   styleUrl: './home.component.scss',
   templateUrl: './home.component.html',
 })
-export class HomeComponent {
-}
+export class HomeComponent {}

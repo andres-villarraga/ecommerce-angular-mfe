@@ -1,17 +1,15 @@
 <header>
-  <h1>
-    E-commerce
-  </h1>
+  <h1>E-commerce</h1>
   <nav>
     <ul class="navbar-list">
       @for (tab of tabs; track tab.id) {
-      <li
-        class="navbar-list__item"
-        [class]="{ 'active': activeTab() === tab.name.toLowerCase()}"
-        (click)="activeTab() === tab.name.toLowerCase() || redirectTo(tab.location)"
-      >
-        <span>{{ tab.name }}</span>
-      </li>
+        <li
+          class="navbar-list__item"
+          [class]="{ active: activeTab() === tab.name.toLowerCase() }"
+          (click)="activeTab() === tab.name.toLowerCase() || redirectTo(tab.location)"
+        >
+          <span>{{ tab.name }}</span>
+        </li>
       }
     </ul>
   </nav>

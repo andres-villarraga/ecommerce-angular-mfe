@@ -11,12 +11,12 @@ export const routes: Routes = [
       {
         path: '',
         redirectTo: 'shop',
-        pathMatch: 'full'
+        pathMatch: 'full',
       },
       buildRemoteRoute('shop', 'mfe-catalog', './routes'),
       buildRemoteRoute('cart', 'mfe-cart', './routes'),
       buildRemoteRoute('checkout', 'mfe-checkout', './routes'),
-    ]
+    ],
   },
   { path: '**', component: NotFoundComponent },
 ];

@@ -1,5 +1,5 @@
 import { Component, computed, inject, input } from '@angular/core';
-import { DomSanitizer } from "@angular/platform-browser";
+import { DomSanitizer } from '@angular/platform-browser';
 import { IconName, ICONS } from '../../types/icon.types';
 
 @Component({
@@ -16,8 +16,5 @@ export class IconComponent {
   size = input<number>(24);
   strokeWidth = input<number>(2);
 
-  protected markup = computed(() =>
-    this.sanitizer.bypassSecurityTrustHtml(ICONS[this.name()]),
-  )
-
+  protected markup = computed(() => this.sanitizer.bypassSecurityTrustHtml(ICONS[this.name()]));
 }
